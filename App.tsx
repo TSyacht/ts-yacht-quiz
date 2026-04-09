@@ -215,33 +215,6 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-4">
-            {/* Student Auth Area in Top Right */}
-            {view !== 'admin' && (
-              currentUser ? (
-                <div className="flex items-center gap-4">
-                   <div className="hidden sm:flex items-center gap-2 text-slate-600 font-medium">
-                      <UserCircle size={20} className="text-blue-600" />
-                      <span>{currentUser.name}</span>
-                   </div>
-                   <button 
-                    onClick={handleStudentLogout}
-                    className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-red-500 transition-colors"
-                  >
-                    <LogOut size={18} />
-                    <span className="hidden sm:inline">登出</span>
-                  </button>
-                </div>
-              ) : (
-                <button 
-                  onClick={() => setIsStudentAuthOpen(true)}
-                  className="flex items-center gap-2 text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-full"
-                >
-                  <LogIn size={18} />
-                  <span>學員登入</span>
-                </button>
-              )
-            )}
-
             {view === 'admin' && (
               <button 
                 onClick={goHome}

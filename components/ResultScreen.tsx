@@ -46,9 +46,6 @@ const ResultScreen: React.FC<Props> = ({ questions, answers, onRestart, onHome, 
               <div className="text-4xl md:text-5xl font-black text-slate-800 tracking-tight drop-shadow-sm">
                   {studentName}
               </div>
-              <p className="text-slate-400 text-xs font-bold mt-2 tracking-widest uppercase">
-                Official Yacht Knowledge Assessment
-              </p>
            </div>
         )}
 
